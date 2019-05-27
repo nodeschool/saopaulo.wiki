@@ -12,5 +12,3 @@ Erick Wendel edited this page on May 27, 2019  ·  [1 revisions](https://github.
 
 -   [Announcements Script for Starting/Ending Events](https://github.com/nodeschool/saopaulo/wiki/Announcements-Script)
 -   [Event Organization Thoughts](https://github.com/nodeschool/saopaulo/wiki/Event-Organization-Thoughts)
--   [🍕 pizza🍕](https://github.com/nodeschool/saopaulo/wiki/Pizza)
--   [Pre Event Checklist](https://github.com/nodeschool/saopaulo/wiki/Pre-Event-Checklist)
