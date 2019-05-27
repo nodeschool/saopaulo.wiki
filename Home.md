@@ -1,6 +1,3 @@
-  
-Erick Wendel edited this page on May 27, 2019  ·  [1 revisions](https://github.com/nodeschool/saopaulo/wiki/Home/_history)
-
 # [](https://github.com/nodeschool/saopaulo/wiki#welcome-to-the-nodeschool-sp-wiki)Welcome to the Nodeschool SF wiki!
 
 ## [](https://github.com/nodeschool/saopaulo/wiki#information-for-mentors)Information for Mentors
